@@ -1,6 +1,6 @@
 ## Directory Structure
 
-Process-CRSS-Res is setup to work with the following directory structure. The Process-CRSS-Res folder can be anywhere, but the `CRSS_DIR` environment variable should be setup on your computer.
+Process-CRSS-Res is setup to work with the following directory structure. The Process-CRSS-Res folder can be anywhere, but the `CRSS_DIR` environment variable should be setup on your computer. However, `main.R` should be run from within the Process-CRSS-Res folder, i.e., set the working directory to this folder. Or better yet, save your fork of Process-CRSS-Res with an RStudio .Rproj file.
 
 If the CRSS.2016 folder exists within the C:\model\CRSS folder, then `CRSS_DIR` should be set to C:\model\CRSS\CRSS.2016. 
 
