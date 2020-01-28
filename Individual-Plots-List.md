@@ -17,9 +17,11 @@ ind_plots
         $`scenario 1`
              $TRUE
     $mead_pe_scatter
-        
-    $shortage_conditions
         $`scenario 1`
             $year: int
             $model: string
+            $ann_text: "scenario 1" | string
+            $add_threshold_stats: TRUE | boolean
+    $shortage_conditions
+  
 ```
