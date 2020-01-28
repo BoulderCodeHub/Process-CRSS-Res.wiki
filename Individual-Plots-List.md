@@ -23,5 +23,13 @@ ind_plots
             $ann_text: "scenario 1" | string
             $add_threshold_stats: TRUE | boolean
     $shortage_conditions
-  
+        $`scenario A`
+            $model: "CRSS" | "MTOM"
+            $year: int
+            $color_var: "mwdIcs" | "WYRelease" (only "WYRelease" if model == "MTOM") 
+            $subtitle: string
+            $segment_locs: c(num, num, num, num)
+            $annotation_loc: c(num, num, num, num)
+       $`scenario B`
+       ...
 ```
