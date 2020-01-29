@@ -42,6 +42,37 @@ ui
 
 ## Data structure of `plot_group`
 
+All entries to the groups are optional, i.e., `simple_5yr` does not have to be specified. The entries to the plot type are required.
+
+```
+plot_group
+    $`group A`
+        $plot_scenarios: c("scen 1", "scen 2")
+        $std_comparison
+            $create: TRUE
+            $years = 2020:2060
+        $csd_ann
+            $create: TRUE
+            $years = 2020:2060
+        $cloud
+             $create: TRUE
+             $scen_labs = c("good scenario", "bad scenario")
+             $title_append = "from January 2020 (observed) CRSS"
+             $caption = NULL | string
+        $heat
+             $create: TRUE
+             $scen_names = c("scen 1" = "favorite scenario", "scen 2" = "bad scenario")
+             $title = "Jan 2020 CRSS"
+             $caption = NULL | string
+             $years = 2020:2026
+        $simple_5yr
+            $create: TRUE
+            $scen_names: c("scen 1" = "favorite scenario", "scen 2" = "bad scenario")
+            $footnote: NA | string
+            $years: 2020:2024
+```
+
+
 ## Data structure of `ind_plots`
 
 Created so that any plots that create one plot for one scenario can be looped through for any/all scenarios that require that plot.
