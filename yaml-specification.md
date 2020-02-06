@@ -58,7 +58,7 @@ defaults:
 - required (at least 1)
 - includes following required sequences
   - name - string scalar
-  - folder - string scalar or sequence. This can also be an r expression wrapped in quotes. Ex: "` r file.path('a', 'b')`"
+  - folder - string scalar or sequence. This can also be an r expression wrapped in quotes. Ex: "\` r file.path('a', 'b')\`"
   - ic - string scalar or sequence. string scalar should be file to initial condition data. sequence has two entries. 
     - powell - float scalar
     - mead - float scalar
