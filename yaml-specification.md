@@ -43,9 +43,19 @@ folders:
 
 Can be overwritten by specifying any in the yaml. Defaults are listed here. 
 
+- start_year - year that plots will start in. 
+- end_year - year that plots will end in
+- ic_dim_number - scenario folders are typically specified in "Model,Supply,Demand,Policy,InitialCondition,Other" format. Because some code specifically breaks out by initial conditions, we need to know which "dimension" corresponds to the initial conditions, where dimension is the number in the comma separated folder name. 
+- legend_wrap - number of characters where legends will wrap at. setting to NULL will not wrap legend entries at all
+- color_label - how to label the color scale on the plots' legends
+
 ```
 defaults:
+  - start_year: 2019
   - end_year: 2060
+  - ic_dim_number: 5
+  - legend_wrap: 20
+  - color_label: "Scenario"
 ```
 
 ## scenarios
