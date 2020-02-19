@@ -159,7 +159,7 @@ scenarios:
     - years: 2 int sequence [start_year, end_year]
     - caption: NULL or string scalar
   - cloud - optional, sequence
-    - scen_labs: string sequence the same length as `plot_groups[scenarios]`
+    - scen_names: string sequence the same length as `plot_groups[scenarios]`
     - title_append: string scalar
     - years: 2 int sequence [start_year, end_year]
     - caption: NULL or string scalar
