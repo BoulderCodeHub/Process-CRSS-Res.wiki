@@ -56,7 +56,7 @@ plot_group
             $years = 2020:2060
         $cloud
              $create: TRUE
-             $scen_labs = c("good scenario", "bad scenario")
+             $scen_names = c("scen 1" = "favorite scenario", "scen 2" = "bad scenario")
              $title_append = "from January 2020 (observed) CRSS"
              $caption = NULL | string
         $heat
