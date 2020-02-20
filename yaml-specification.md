@@ -67,9 +67,9 @@ defaults:
 
 - required (at least 1)
 - includes following required sequences
-  - name - string scalar
-  - folder - string scalar or sequence. This can also be an r expression wrapped in quotes. Ex: "\` r file.path('a', 'b')\`"
-  - ic - string scalar or sequence. string scalar should be file to initial condition data. sequence has two entries. 
+  - name - string scalar. This can also be an r expression wrapped in quotes. Ex: "\` r file.path('a', 'b')\`"
+  - folder - string scalar or sequence. This can also be an r expression wrapped in quotes. Ex: "\`r RWDataPlyr::rw_scen_gen_names('DNF', 'CT', c('IG', 'NA'))\`"
+  - ic - string scalar or sequence. string scalar should be file to initial condition data or it can be an r expression wrapped in quotes. Ex: "\`r file.path('a', 'b')\`". sequence has two entries. 
     - powell - float scalar
     - mead - float scalar
   - start_year - float scalar
