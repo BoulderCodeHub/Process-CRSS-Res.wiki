@@ -179,7 +179,7 @@ plot_groups:
           years: [2019, 2026]
           caption: NULL
         cloud:
-          scen_labs: ["IG", "NA"]
+          scen_names: ["IG", "NA"]
           plot_colors: ["#F8766D", "#00BFC4"]
           title_append: from August 2018 CRSS
           caption: "This and that"
