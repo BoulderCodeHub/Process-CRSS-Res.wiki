@@ -186,7 +186,7 @@ plot_groups:
           years: [1999,2026]
     - aug2june:  
         scenarios: ["Aug 2018 - IG", "June 2019 w/ DCP"]
-        scen_names: ["IG", "NA"]
+        scen_names: ["Aug 2018", "June 2019 DCP"]
         plot_colors: ["#F8766D", "#00BFC4"]
         years: [2018, 2036]
         caption: "Every plot gets this"
