@@ -24,7 +24,7 @@ process_data:
 - **required**
 - sequence of the following string scalars.
   - i_folder - required
-  - CRSSDIR - required (or make optional and go with $CRSS_DIR?)
+  - CRSSDIR - optional. Defaults to CRSS_DIR environment variable.
   - crss_month - required
   - pdf_name - required
   - extra_label - optional. Defaults to `''` if not specified.
