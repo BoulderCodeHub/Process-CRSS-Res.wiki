@@ -86,7 +86,7 @@ defaults:
 - shortage_conditions: sequence, optional. If specified, then all the following entries are required. 
   - model: CRSS or MTOM
   - year: int scalar
-  - color_var: mwdICS or XXXXXXXX
+  - color_var: string scalar. If model is CRSS it can be "mwdICS" or "WYRelease". If model is MTOM, it must be "WYRelease"
   - subtitle: string scalar
   - segment_locs - float sequence of four points. Specifies the [start_y, end_y, start_x, end_x] for the line drawn to annotate the figure
   - annotation_loc - float sequence of two points. Specifies the [x, y] location for annotation text to be drawn at. 
