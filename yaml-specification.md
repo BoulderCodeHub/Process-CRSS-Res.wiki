@@ -30,20 +30,25 @@ process_data:
 - **required**
 - sequence of the following string scalars.
   - i_folder - required
+    - this is the folder that includes all Scenario folders (see below). 
   - CRSSDIR - optional. Defaults to CRSS_DIR environment variable.
   - crss_month - required
   - pdf_name - required
   - extra_label - optional. Defaults to `''` if not specified.
 
+`CRSSDIR`, `crss_month`, and `pdf_name` together control the output location and name. The code creates a results folder inside of `CRSSDIR` if it does not already exist, and then creates the `crss_month` folder inside of that folder. The `pdf_name` is stored in that folder, as are other folders containing temporary data and certain figures that are saved as png files. `extra_label` can be used to add extra text to the beginning of all saved files.
+
 Examples: 
 ```
 folders:
-  i_folder: "C:/alan/CRSS/tmp_output"
+  i_folder: "C:/alan/CRSS/Scenario"
   CRSSDIR: "C:/alan/CRSS/tmp_output"
   crss_month: "dev"
   pdf_name: 'ig_vs_na.pdf'
   extra_label: ""
 ```
+
+This example will read in scenario data from C:/alan/CRSS/Scenario. It will store results in C:/alan/CRSS/tmp_output/results/dev, specifically C:/alan/CRSS/tmp_output/results/dev/ig_vs_na.pdf will contain most figures.
 
 ## global defaults
 
