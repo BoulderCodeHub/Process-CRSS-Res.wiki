@@ -1,3 +1,5 @@
+Any yaml list items that are identified as "optional" can be left out of the yaml file. The default value that is described will used if it is not user specified.
+
 ## process_data
 
 - **required**
@@ -31,7 +33,7 @@ process_data:
 - sequence of the following string scalars.
   - i_folder - required
     - this is the folder that includes all Scenario folders (see below). 
-  - CRSSDIR - optional. Defaults to CRSS_DIR environment variable.
+  - CRSSDIR - optional. Defaults to CRSS_DIR environment variable if not specified.
   - crss_month - required
   - pdf_name - required
   - extra_label - optional. Defaults to `''` if not specified.
