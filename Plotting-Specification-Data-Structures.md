@@ -1,3 +1,5 @@
+This page includes documentation for how the internal data structure represent the different plot types, plot groups, and scenarios. Unless you are working on the internal code, it is unlikely you will care about this.
+
 The first value represents the default value if it is not specified.
 
 ## Data structure of `ui`
