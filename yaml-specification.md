@@ -7,12 +7,18 @@
   - csd_data
   - crss_short_cond_data
 
-Examples:
+Example 1, process all four data sources:
 ```
 process_data: TRUE
+```
 
+Example 2, process none of the data sources:
+```
 process_data: FALSE
+```
 
+Example 3, process 3 of 4 data sources:
+```
 process_data:
   sys_cond_data: TRUE
   pe_data: TRUE
