@@ -164,7 +164,7 @@ scenarios:
 - sequence of sequences if specified
 - each entry begins with a plot group name:
   ```
-  plot_groups:
+  plot_group:
     - august_vs_january:
       more stuff...
   ```
@@ -192,7 +192,7 @@ scenarios:
 
 Examples:
 ```
-plot_groups: 
+plot_group: 
     - aug2obs:
         scenarios: ["Aug 2018 - IG", "Aug 2018 - NA"]
         std_comparison: TRUE
